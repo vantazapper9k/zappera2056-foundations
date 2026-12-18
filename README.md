@@ -10,3 +10,9 @@
 - **Files:** `hash_table.py`, `min_heap.py`, `scheduler.py`, `alert_router.py`
 - **Status:** Completed (AI-assisted structure + manual variant implementation)
 
+## 03. Search & Sort (Practical Focus)
+
+• Concepts: Linear Search O(n), Binary Search O(log n), Insertion Sort O(n^2) vs Timsort O(n log n)
+• Practical Tools: Python sorted() with key=lambda, bisect.bisect_left()
+• Files: log_analyzer.py
+• Status: Completed (Conceptual review + practical standard library implementation)
